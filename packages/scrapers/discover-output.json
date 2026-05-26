@@ -1,0 +1,190 @@
+[
+  {
+    "site": "UNIDAS",
+    "requests": [
+      {
+        "url": "https://fonts.googleapis.com/css?family=Roboto:300,400,500,700,900&display=swap",
+        "method": "GET"
+      },
+      {
+        "url": "https://apisiterac.unidas.com.br/api/v3/cms/navigation?per_page=100&lang=pt",
+        "method": "GET"
+      },
+      {
+        "url": "https://apisiterac.unidas.com.br/api/v3/cms/pages?slug=home&lang=pt",
+        "method": "GET"
+      },
+      {
+        "url": "https://apisiterac.unidas.com.br/api/v3/cms/navigation?per_page=100&lang=pt",
+        "method": "GET"
+      },
+      {
+        "url": "https://apisiterac.unidas.com.br/api/v3/cms/pages?slug=home&lang=pt",
+        "method": "GET"
+      },
+      {
+        "url": "https://apisiterac.unidas.com.br/api/v3/cms/feature-flags",
+        "method": "GET"
+      },
+      {
+        "url": "https://apisiterac.unidas.com.br/api/v3/cms/store-popups?per_page=100&lang=pt",
+        "method": "GET"
+      },
+      {
+        "url": "https://www.google.com/ccm/collect?rcb=16&frm=0&ae=g&en=page_view&dl=https%3A%2F%2Fwww.unidas.com.br%2F&scrsrc=www.googletagmanager.com&rnd=732681357.1778680961&dt=Unidas%20%7C%20Aluguel%20de%20carros%20em%20todo%20o%20Brasil%20melhores%20pre%C3%A7os&auid=144020081.1778680961&navt=n&npa=0&ep.ads_data_redaction=0&gtm=45He6581h1v844459614za200zd844459614xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=0~115616986~115938466~115938469~118463262~118494634~118806962&apve=1&apvf=f&apvc=1&tft=1778680960595&tfd=8635",
+        "method": "POST"
+      },
+      {
+        "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/931232517/?random=1778680960838&cv=11&fst=1778680960838&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6581h1v888922665z8844459614za20gzb844459614zd844459614xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=0~115616985~115938466~115938468~118463262&u_w=1366&u_h=768&url=https%3A%2F%2Fwww.unidas.com.br%2F&rcb=16&frm=0&tiba=Unidas%20%7C%20Aluguel%20de%20carros%20em%20todo%20o%20Brasil%20melhores%20pre%C3%A7os&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=144020081.1778680961&uaa=x86&uab=64&uafvl=Chromium%3B148.0.7778.96%7CHeadlessChrome%3B148.0.7778.96%7CNot%252FA)Brand%3B99.0.0.0&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&data=event%3Dgtag.config&rfmt=3&fmt=4",
+        "method": "GET"
+      },
+      {
+        "url": "https://www.google.com/rmkt/collect/931232517/?random=1778680960838&cv=11&fst=1778680960838&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6581h1v888922665z8844459614za20gzb844459614zd844459614xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=0~115616985~115938466~115938468~118463262&u_w=1366&u_h=768&url=https%3A%2F%2Fwww.unidas.com.br%2F&rcb=16&frm=0&tiba=Unidas%20%7C%20Aluguel%20de%20carros%20em%20todo%20o%20Brasil%20melhores%20pre%C3%A7os&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=144020081.1778680961&uaa=x86&uab=64&uafvl=Chromium%3B148.0.7778.96%7CHeadlessChrome%3B148.0.7778.96%7CNot%252FA)Brand%3B99.0.0.0&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&data=event%3Dgtag.config&gcp=5",
+        "method": "POST"
+      },
+      {
+        "url": "https://www.google.com/ccm/collect?rcb=16&frm=0&en=page_view&dl=https%3A%2F%2Fwww.unidas.com.br%2F&scrsrc=www.googletagmanager.com&rnd=732681357.1778680961&dt=Unidas%20%7C%20Aluguel%20de%20carros%20em%20todo%20o%20Brasil%20melhores%20pre%C3%A7os&auid=144020081.1778680961&navt=n&npa=0&gtm=45be6581h1v888922665z8844459614za20gzb844459614zd844459614xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=0~115616985~115938466~115938468~118463262&apve=1&apvf=f&apvc=0&tids=AW-931232517&tid=AW-931232517&tft=1778680960875&tfd=8915",
+        "method": "POST"
+      },
+      {
+        "url": "https://sgtm.unidas.com.br/g/collect?v=2&tid=G-RACRACRAC&gtm=45je6581h1z8844459614za20gzb844459614zd844459614&_p=1778680959776&gcd=13l3l3l3l1l1&npa=0&dma=0&ecid=262732027&_fplc=0&are=1&cid=1402958803.1778680961&frm=0&pscdl=noapi&rcb=9&sr=1366x768&uaa=x86&uab=64&uafvl=Chromium%3B148.0.7778.96%7CHeadlessChrome%3B148.0.7778.96%7CNot%252FA)Brand%3B99.0.0.0&uam=&uamb=0&uap=Windows&uapv=10.0&uaw=0&ul=en-us&ur=BR-PB&sst.etld=google.com.br&sst.tft=1778680959776&sst.lpc=164949755&sst.navt=n&sst.ude=0&sst.sw_exp=1&_s=1&tag_exp=0~115616985~115938466~115938468~118128922~118463261&sid=1778680960&sct=1&seg=0&dl=https%3A%2F%2Fwww.unidas.com.br%2F&dt=Unidas%20%7C%20Aluguel%20de%20carros%20em%20todo%20o%20Brasil%20melhores%20pre%C3%A7os&_tu=BA&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=8994&richsstsse",
+        "method": "GET"
+      },
+      {
+        "url": "https://analytics.google.com/g/collect?v=2&tid=G-ZNPXCGQ4RC&gtm=45je6581h1v870574790z8844459614za20gzb844459614zd844459614&_p=1778680959776&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&ecid=1411230452&_eu=AAAAAGA&are=1&cid=1402958803.1778680961&ec_mode=a&frm=0&pscdl=noapi&rcb=2&sr=1366x768&uaa=x86&uab=64&uafvl=Chromium%3B148.0.7778.96%7CHeadlessChrome%3B148.0.7778.96%7CNot%252FA)Brand%3B99.0.0.0&uam=&uamb=0&uap=Windows&uapv=10.0&uaw=0&ul=en-us&gaf=2&_s=1&tag_exp=0~115938466~115938468~118463261~118494634&sid=1778680961&sct=1&seg=0&dl=https%3A%2F%2Fwww.unidas.com.br%2F&dt=Unidas%20%7C%20Aluguel%20de%20carros%20em%20todo%20o%20Brasil%20melhores%20pre%C3%A7os&en=page_view&_fv=1&_ss=2&tfd=9084",
+        "method": "POST"
+      },
+      {
+        "url": "https://stats.g.doubleclick.net/g/collect?v=2&tid=G-ZNPXCGQ4RC&cid=1402958803.1778680961&gtm=45je6581h1v870574790z8844459614za20gzb844459614zd844459614&rcb=2&aip=1&dma=0&gcd=13l3l3l3l1l1&npa=0&frm=0&tag_exp=0~115938466~115938468~118463261~118494634",
+        "method": "POST"
+      },
+      {
+        "url": "https://www.google-analytics.com/j/collect?v=1&_v=j102&a=104071348&t=pageview&_s=1&dl=https%3A%2F%2Fwww.unidas.com.br%2F&dr=&ul=en-us&dt=Unidas%20%7C%20Aluguel%20de%20carros%20em%20todo%20o%20Brasil%20melhores%20pre%C3%A7os&sr=1366x768&vp=1366x768&_u=YADAAEABAAAAACAFK~&jid=1413598128&gjid=1301386498&cid=1402958803.1778680961&tid=UA-29919851-1&_gid=1644603407.1778680961&_r=1&_slc=1&gtm=45He6581h1n81T3DXBRHv844459614za200zd844459614&cd7=n%2Fa&gcd=13l3l3l3l1l1&dma=0&tag_exp=0~115616986~115938466~115938469~118463262~118494634&z=83102697&cd22=504",
+        "method": "POST"
+      },
+      {
+        "url": "https://px.ads.linkedin.com/wa/?medium=fetch&fmt=g",
+        "method": "POST",
+        "postData": "H4sIAAAAAAAAA1WP0UrDMBSGXyWc63SrbGva3E3QUfBCXN2NiCTN6RZMk5iTIjL3PD6ILyabIHj58cHH/x8hWkMgn5ZNuShX4pkD9cnGvMNENniQi7LmkO2IIK+EqKu6bKqyqQQHE0ZlPUiYvDWKZn0YZzoBhyk5kHDIOZKcz//ZOXCIao+dzQ5BwuNFsk+2dtN+QscM"
+      },
+      {
+        "url": "https://lp.unidas.com.br/admin-unidas/api/snippets/embed/script",
+        "method": "GET"
+      },
+      {
+        "url": "https://dev.visualwebsiteoptimizer.com/events/t/u?en=gtm.pageIsIdle&a=831986&v=0784b695&_cu=https%3A%2F%2Fwww.unidas.com.br%2F",
+        "method": "POST",
+        "postData": "{\"d\":{\"msgId\":\"D750A2F70EB674DCA3BD6235D8E9A196A-1778680961297\",\"visId\":\"D750A2F70EB674DCA3BD6235D8E9A196A\",\"event\":{\"props\":{\"vwoMeta\":{\"source\":\"gtm\",\"ogName\":\"pageIsIdle\"},\"page\":{\"title\":\"Unidas |"
+      },
+      {
+        "url": "https://www.google.com/pagead/1p-user-list/931232517/?random=1778680960838&cv=11&fst=1778680800000&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6581h1v888922665z8844459614za20gzb844459614zd844459614xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=0~115616985~115938466~115938468~118463262&u_w=1366&u_h=768&url=https%3A%2F%2Fwww.unidas.com.br%2F&rcb=16&frm=0&tiba=Unidas%20%7C%20Aluguel%20de%20carros%20em%20todo%20o%20Brasil%20melhores%20pre%C3%A7os&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=144020081.1778680961&uaa=x86&uab=64&uafvl=Chromium%3B148.0.7778.96%7CHeadlessChrome%3B148.0.7778.96%7CNot%252FA)Brand%3B99.0.0.0&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&data=event%3Dgtag.config&rfmt=3&fmt=3&is_vtc=1&cid=CAQSsQEABaugffvXKuYiuEBcykH_cBuG6zQ4GPPDxqJhXVvbHs3AhhHvsKKsHjyJ20k1aufT2zt5Eiy3hChuhTxF0g1s7Bdvl3TfkVidxdXEq96uPklM0K31iJywcZlKNewTwNZFUDsRVDf8Lw5tSk2EvQF4JRu8jgzN3NdkIUVckegLI8LhOQizK9C-pbaA3dGjalG7l2L9o-hwmhPPBz_ehcvEOl6gohnFnaJugwMVE3oML_E&random=3741851173&rmt_tld=0&ipr=y",
+        "method": "GET"
+      },
+      {
+        "url": "https://www.google.com.br/pagead/1p-user-list/931232517/?random=1778680960838&cv=11&fst=1778680800000&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6581h1v888922665z8844459614za20gzb844459614zd844459614xec&gcd=13l3l3l3l1l1&dma=0&tag_exp=0~115616985~115938466~115938468~118463262&u_w=1366&u_h=768&url=https%3A%2F%2Fwww.unidas.com.br%2F&rcb=16&frm=0&tiba=Unidas%20%7C%20Aluguel%20de%20carros%20em%20todo%20o%20Brasil%20melhores%20pre%C3%A7os&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=144020081.1778680961&uaa=x86&uab=64&uafvl=Chromium%3B148.0.7778.96%7CHeadlessChrome%3B148.0.7778.96%7CNot%252FA)Brand%3B99.0.0.0&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&data=event%3Dgtag.config&rfmt=3&fmt=3&is_vtc=1&cid=CAQSsQEABaugffvXKuYiuEBcykH_cBuG6zQ4GPPDxqJhXVvbHs3AhhHvsKKsHjyJ20k1aufT2zt5Eiy3hChuhTxF0g1s7Bdvl3TfkVidxdXEq96uPklM0K31iJywcZlKNewTwNZFUDsRVDf8Lw5tSk2EvQF4JRu8jgzN3NdkIUVckegLI8LhOQizK9C-pbaA3dGjalG7l2L9o-hwmhPPBz_ehcvEOl6gohnFnaJugwMVE3oML_E&random=3741851173&rmt_tld=1&ipr=y",
+        "method": "GET"
+      },
+      {
+        "url": "https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js",
+        "method": "GET"
+      },
+      {
+        "url": "https://dev.visualwebsiteoptimizer.com/events/t/u?en=gtm.OneTrustLoaded&a=831986&v=0784b695&_cu=https%3A%2F%2Fwww.unidas.com.br%2F",
+        "method": "POST",
+        "postData": "{\"d\":{\"msgId\":\"D750A2F70EB674DCA3BD6235D8E9A196A-1778680961675\",\"visId\":\"D750A2F70EB674DCA3BD6235D8E9A196A\",\"event\":{\"props\":{\"OnetrustActiveGroups\":\",C0001,\",\"vwoMeta\":{\"source\":\"gtm\",\"ogName\":\"OneTr"
+      },
+      {
+        "url": "https://dev.visualwebsiteoptimizer.com/events/t/u?en=gtm.OptanonLoaded&a=831986&v=0784b695&_cu=https%3A%2F%2Fwww.unidas.com.br%2F",
+        "method": "POST",
+        "postData": "{\"d\":{\"msgId\":\"D750A2F70EB674DCA3BD6235D8E9A196A-1778680961675\",\"visId\":\"D750A2F70EB674DCA3BD6235D8E9A196A\",\"event\":{\"props\":{\"OptanonActiveGroups\":\",C0001,\",\"vwoMeta\":{\"source\":\"gtm\",\"ogName\":\"Optano"
+      },
+      {
+        "url": "https://dev.visualwebsiteoptimizer.com/events/t/u?en=gtm.OneTrustGroupsUpdated&a=831986&v=0784b695&_cu=https%3A%2F%2Fwww.unidas.com.br%2F",
+        "method": "POST",
+        "postData": "{\"d\":{\"msgId\":\"D750A2F70EB674DCA3BD6235D8E9A196A-1778680961675\",\"visId\":\"D750A2F70EB674DCA3BD6235D8E9A196A\",\"event\":{\"props\":{\"OnetrustActiveGroups\":\",C0001,\",\"vwoMeta\":{\"source\":\"gtm\",\"ogName\":\"OneTr"
+      },
+      {
+        "url": "https://lp.unidas.com.br/admin-unidas/api/snippets/embed?domain=www.unidas.com.br",
+        "method": "GET"
+      },
+      {
+        "url": "https://r1.visualwebsiteoptimizer.com/analyze?_a=831986&_u=https%3A%2F%2Fwww.unidas.com.br%2F",
+        "method": "POST"
+      },
+      {
+        "url": "https://rum.azion.net/beacon/navigation",
+        "method": "POST",
+        "postData": "{\"scriptid\":\"4574k\",\"client_id\":\"4574k\",\"referrer\":\"\",\"platform\":\"Win32\",\"userAgent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.7778.96 Safari/537.3"
+      },
+      {
+        "url": "https://analytics.google.com/g/collect?v=2&tid=G-ZNPXCGQ4RC&gtm=45je6581h1v870574790z8844459614za20gzb844459614zd844459614&_p=1778680959776&gcd=13l3l3l3l1l1&npa=0&dma=0&ecid=1411230452&_eu=AAAAAGQ&are=1&cid=1402958803.1778680961&frm=0&pscdl=noapi&rcb=2&sr=1366x768&uaa=x86&uab=64&uafvl=Chromium%3B148.0.7778.96%7CHeadlessChrome%3B148.0.7778.96%7CNot%252FA)Brand%3B99.0.0.0&uam=&uamb=0&uap=Windows&uapv=10.0&uaw=0&ul=en-us&gaf=2&_s=2&tag_exp=0~115938466~115938468~118463261~118494634&uid=&sid=1778680961&sct=1&seg=0&dl=https%3A%2F%2Fwww.unidas.com.br%2F&dt=Unidas%20%7C%20Aluguel%20de%20carros%20em%20todo%20o%20Brasil%20melhores%20pre%C3%A7os&en=view_promotion&ep.promotion_id=&ep.promotion_name=&ep.location_id=%2F&epn.creative_slot=0&_et=6&tfd=14093",
+        "method": "POST"
+      },
+      {
+        "url": "https://r1.visualwebsiteoptimizer.com/analyze?_a=831986&_u=https%3A%2F%2Fwww.unidas.com.br%2F",
+        "method": "POST"
+      }
+    ],
+    "jsonResponses": [
+      {
+        "url": "https://apisiterac.unidas.com.br/api/v3/cms/store-popups?per_page=100&lang=pt",
+        "status": 200,
+        "contentType": "application/json; charset=utf-8",
+        "bodyPreview": "[{\"acf\":{\"title\":\"Chegando pelo aeroporto?\",\"description\":\"Se não, confira lojas próximas com preços promocionais e horários flexíveis: Jurubatuba | Carrefour Nações Unidas | Plaza Sul\",\"cta\":\"Ok, entendi.\",\"storeId\":\"SAO3\",\"type\":\"popup\"}}]",
+        "hasPrice": false,
+        "timestamp": "2026-05-13T14:02:40.619Z"
+      },
+      {
+        "url": "https://apisiterac.unidas.com.br/api/v3/cms/feature-flags",
+        "status": 200,
+        "contentType": "application/json; charset=utf-8",
+        "bodyPreview": "[{\"acf\":{\"description\":\"Habitar a busca de lojas internacional no masterflow\",\"key\":\"habilitarBuscaInternacionalMasterflow\",\"active\":true}},{\"acf\":{\"description\":\"Controla a exibição do 10x sem juros.\",\"key\":\"exibirAvisoSemJuros\",\"active\":true}},{\"acf\":{\"description\":\"Controla a exibição do aviso CRM Vale Bonus.\",\"key\":\"exibirValeBonus\",\"active\":false}},{\"acf\":{\"description\":\"Quando o toggle estiver ativo, irá exibir o botão de \\\"indicar condutor\\\" em multas.\",\"key\":\"indicarCondutor\",\"active\":true}},{\"acf\":{\"description\":\"Ative essa toggle para começar a utilizar a cotação com ID da PROS para enviar e verificar expiração da cotação.\",\"key\":\"utilizarCacheCotacaoPros\",\"active\":true}},{\"acf\":{\"description\":\"Quando ativa, realiza a validação de cupom na cotação\",\"key\":\"api_validacao_cupom_cota",
+        "hasPrice": false,
+        "timestamp": "2026-05-13T14:02:40.620Z"
+      },
+      {
+        "url": "https://cdn.cookielaw.org/consent/018de739-301e-7e17-906c-af73b98cdb22/018de739-301e-7e17-906c-af73b98cdb22.json",
+        "status": 200,
+        "contentType": "application/json",
+        "bodyPreview": "{\"CookieSPAEnabled\":false,\"CookieSameSiteNoneEnabled\":false,\"CookieV2CSPEnabled\":false,\"MultiVariantTestingEnabled\":false,\"UseV2\":true,\"MobileSDK\":false,\"SkipGeolocation\":true,\"ScriptType\":\"PRODUCTION\",\"Version\":\"202603.1.0\",\"OptanonDataJSON\":\"018de739-301e-7e17-906c-af73b98cdb22\",\"GeolocationUrl\":\"https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location\",\"BulkDomainCheckUrl\":\"https://cookies-data.onetrust.io/bannersdk/v1/domaingroupcheck\",\"RuleSet\":[{\"Id\":\"019d0705-3283-733b-9ae8-7f7a64b72a9b\",\"Name\":\"Geral\",\"Countries\":[\"pr\",\"ps\",\"pw\",\"py\",\"qa\",\"ad\",\"ae\",\"af\",\"ag\",\"ai\",\"al\",\"am\",\"ao\",\"aq\",\"ar\",\"as\",\"au\",\"aw\",\"az\",\"ba\",\"bb\",\"rs\",\"bd\",\"ru\",\"bf\",\"rw\",\"bh\",\"bi\",\"bj\",\"bl\",\"bm\",\"bn\",\"bo\",\"sa\",\"sb\",\"bq\",\"br\",\"sc\",\"bs\",\"sd\",\"bt\",\"bv\",\"sg\",\"sh\",\"bw\",\"sj\",\"by\",\"bz\",\"sl\",\"sn\",\"so\",\"ca\",\"sr",
+        "hasPrice": false,
+        "timestamp": "2026-05-13T14:02:41.308Z"
+      },
+      {
+        "url": "https://cdn.cookielaw.org/consent/018de739-301e-7e17-906c-af73b98cdb22/019d0705-3283-733b-9ae8-7f7a64b72a9b/pt.json",
+        "status": 200,
+        "contentType": "application/json",
+        "bodyPreview": "{\"DomainData\":{\"pclifeSpanYr\":\"Ano\",\"pclifeSpanYrs\":\"Anos\",\"pclifeSpanSecs\":\"Alguns segundos\",\"pclifeSpanWk\":\"Semana\",\"pclifeSpanWks\":\"Semanas\",\"pccontinueWithoutAcceptText\":\"Continue sem aceitar\",\"pccloseButtonType\":\"Icon\",\"MainText\":\"Centro de preferências de privacidade\",\"MainInfoText\":\"Utilizamos os cookies para otimizar a navegação em nosso site. Todos os cookies, exceto os estritamente necessários, necessitam de consentimento para serem executados. Para saber mais acesse nossa \\\"Política de Cookies\\\". \",\"AboutText\":\"Mais informações\",\"AboutCookiesText\":\"A sua privacidade\",\"ConfirmText\":\"Permitir todos\",\"AllowAllText\":\"Guardar definições\",\"CookiesUsedText\":\"Cookies utilizados\",\"CookiesDescText\":\"Descrição\",\"AboutLink\":\"https://www.unidas.com.br/a-unidas/politica-de-privacidade\",\"Activ",
+        "hasPrice": true,
+        "timestamp": "2026-05-13T14:02:41.644Z"
+      },
+      {
+        "url": "https://cdn.cookielaw.org/scripttemplates/202603.1.0/assets/otFlat.json",
+        "status": 200,
+        "contentType": "application/json",
+        "bodyPreview": "\n            {\n                \"name\": \"otFlat\",\n                \"html\": \"PGRpdiBpZD0ib25ldHJ1c3QtYmFubmVyLXNkayIgY2xhc3M9Im90RmxhdCI+PGRpdiByb2xlPSJkaWFsb2ciPjxkaXYgY2xhc3M9Im90LXNkay1jb250YWluZXIiPjxkaXYgY2xhc3M9Im90LXNkay1yb3ciPjxkaXYgaWQ9Im9uZXRydXN0LWdyb3VwLWNvbnRhaW5lciIgY2xhc3M9Im90LXNkay1laWdodCBvdC1zZGstY29sdW1ucyI+PGRpdiBjbGFzcz0iYmFubmVyX2xvZ28iPjwvZGl2PjxkaXYgaWQ9Im9uZXRydXN0LXBvbGljeSI+PGgyIGlkPSJvbmV0cnVzdC1wb2xpY3ktdGl0bGUiPlRpdGxlPC9oMj48ZGl2IGlkPSJvbmV0cnVzdC1wb2xpY3ktdGV4dCI+dGl0bGU8YSBocmVmPSIjIj5wb2xpY3k8L2E+PC9kaXY+PGRpdiBjbGFzcz0ib3QtZHBkLWNvbnRhaW5lciI+PGgzIGNsYXNzPSJvdC1kcGQtdGl0bGUiPldlIGNvbGxlY3QgZGF0YSBpbiBvcmRlciB0byBwcm92aWRlOjwvaDM+PGRpdiBjbGFzcz0ib3QtZHBkLWNvbnRlbnQiPjxwIGNsYXNzPSJvdC1kcGQtZGVzYyI+ZGVzY3JpcHRpb248L3A+PC9kaXY+PC9kaXY+PC9kaXY+PC9kaXY+PGRpdiBpZD",
+        "hasPrice": false,
+        "timestamp": "2026-05-13T14:02:41.683Z"
+      },
+      {
+        "url": "https://cdn.cookielaw.org/scripttemplates/202603.1.0/assets/v2/otPcCenter.json",
+        "status": 200,
+        "contentType": "application/json",
+        "bodyPreview": "\n        {\n            \"name\": \"otPcCenter\",\n            \"html\": \"PGRpdiBpZD0ib25ldHJ1c3QtcGMtc2RrIiBjbGFzcz0ib3RQY0NlbnRlciBvdC1oaWRlIG90LWZhZGUtaW4iPjxkaXYgcm9sZT0iZGlhbG9nIiBhcmlhLW1vZGFsPSJ0cnVlIj48IS0tIENsb3NlIEJ1dHRvbiAtLT48ZGl2IGNsYXNzPSJvdC1wYy1oZWFkZXIiPjwhLS0gTG9nbyBUYWcgLS0+PGRpdiBjbGFzcz0ib3QtcGMtbG9nbyI+PC9kaXY+PGJ1dHRvbiBpZD0iY2xvc2UtcGMtYnRuLWhhbmRsZXIiIGNsYXNzPSJvdC1jbG9zZS1pY29uIiBhcmlhLWxhYmVsPSJDbG9zZSI+PC9idXR0b24+PC9kaXY+PCEtLSBDbG9zZSBCdXR0b24gLS0+PGRpdiBpZD0ib3QtcGMtY29udGVudCIgY2xhc3M9Im90LXBjLXNjcm9sbGJhciI+PGgyIGlkPSJvdC1wYy10aXRsZSI+WW91ciBQcml2YWN5PC9oMj48ZGl2IGlkPSJvdC1wYy1kZXNjIj48L2Rpdj48YnV0dG9uIGlkPSJhY2NlcHQtcmVjb21tZW5kZWQtYnRuLWhhbmRsZXIiIG90LWJ1dHRvbi1vcmRlcj0iMCI+QWxsb3cgYWxsPC9idXR0b24+PHNlY3Rpb24gY2xhc3M9Im90LXNkay1yb3cgb3QtY2F0LWdycCI+PGgzIGlkPSJvdC",
+        "hasPrice": false,
+        "timestamp": "2026-05-13T14:02:41.698Z"
+      },
+      {
+        "url": "https://lp.unidas.com.br/admin-unidas/api/snippets/embed?domain=www.unidas.com.br",
+        "status": 200,
+        "contentType": "application/json",
+        "bodyPreview": "{\"builders\":[{\"id\":\"59d00ef8-dcd3-4410-8a38-4aaa155dbb97\",\"name\":\"Banner RAC\",\"urlFilter\":null,\"excludeUrlFilter\":null,\"parentCssSelector\":\"app-home\",\"insertPosition\":\"prepend\",\"html\":\"<div id=\\\"unidas-banner\\\">\\r\\n  <section class=\\\"banner-section\\\">\\r\\n    <div class=\\\"banner-header\\\">\\r\\n      <div class=\\\"banner-logo\\\">\\r\\n        <a href=\\\"{{link_redirect}}\\\" target=\\\"_blank\\\">\\r\\n          <img src=\\\"{{imagem}}\\\" width=\\\"55\\\" height=\\\"55\\\" alt=\\\"Unidas\\\">\\r\\n        </a>\\r\\n      </div>\\r\\n      <div class=\\\"banner-text\\\">\\r\\n        <h3 class=\\\"banner-title\\\">{{titulo}}</h3>\\r\\n        <p class=\\\"banner-subtitle\\\">{{texto}}</p>\\r\\n      </div>\\r\\n    </div>\\r\\n    <a href=\\\"{{link_redirect}}\\\" target=\\\"_blank\\\" class=\\\"banner-button\\\">{{texto_botao}}</a>\\r\\n  </section>\\r\\n  \\r\\n  <",
+        "hasPrice": false,
+        "timestamp": "2026-05-13T14:02:43.794Z"
+      }
+    ],
+    "errors": [
+      "Error: page.waitForTimeout: Target page, context or browser has been closed"
+    ]
+  }
+]

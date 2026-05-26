@@ -1,0 +1,62 @@
+{
+  "usableSessionsCount": 1,
+  "retiredSessionsCount": 0,
+  "sessions": [
+    {
+      "id": "session_UVBh24kB65",
+      "cookieJar": {
+        "version": "tough-cookie@6.0.1",
+        "storeType": "MemoryCookieStore",
+        "rejectPublicSuffixes": true,
+        "enableLooseMode": false,
+        "allowSpecialUseDomain": true,
+        "prefixSecurity": "silent",
+        "cookies": [
+          {
+            "key": "_abck",
+            "value": "20DF881D01F37DE091A7F559C4A38C84~-1~YAAQ0ikMF5OPb1aeAQAAhGi8YA9a3JgB/SdqkoqYp1a6u8/jjDWh5V2ByMoo8ruqROJfkFiZayWGq+lUoVh+fpe2pfGlbiawmyvK7+7O8j5/uaIXKpOE244RqkNru3/twHEpV7e8UTsAeUJ5RP7dkP0WEKqDooLdX/cqI6Ix8ylDOGWrM/uL/pEVnDVy3ZX3tdmlrMZrL74F6Euo9R5+zQ54at3LbBI7aHNlOMQHnUOllS1iQ9uySJBvum7ucgqEt7SP+l7fbfNK6s2szJ+J2fZAvozNHtHIcsgFGr8KIdKA3iiXIhBMJRaaMa8riE81U/3SEdKzUC+RJTY8PNS/rOa/9GP0BKBMALy96uYpZMv1P9OBHWSjoAnRqNHpkFnPrre0dVsNx5cX6jLEcGrLui+fOc3GB4eODOKM9lMJlVd8h+X0mBbP+hfcTpqMmt/lisKQIh3j18hb9Q==~-1~-1~-1~-1~-1",
+            "expires": "2027-05-25T20:03:40.000Z",
+            "maxAge": 31536000,
+            "domain": "localiza.com",
+            "path": "/",
+            "secure": true,
+            "hostOnly": false,
+            "creation": "2026-05-25T20:03:40.815Z",
+            "lastAccessed": "2026-05-25T20:03:40.815Z"
+          },
+          {
+            "key": "ak_bmsc",
+            "value": "6AB1005C714C46A1AC6C5AFDB6B30D57~000000000000000000000000000000~YAAQ0ikMF5SPb1aeAQAAhGi8YB/vc+ptETYP2i+0FzEpymVYCpkpyYjP1+04negNWwJ/gBM0jg7jr36YaZeltRPtzgKbC/K/SUQQrf2P1ioy0Hld0Okc7oQHZHW6bapT3vppDb+ICMmkzdqlDAEMl4k56dmXGyUSwT1tE0Mp7t1jhtNrL08C/tE0x6yndfhdtDpW33+z76TgARssrVC6zl5SGVef97qC2gQA3w4R3QkwljKZrFxs6TG3Ow7v2fwglWqTbiP06LMhmsD4vElHpONNs0+VF1BjDqFbCI5+zOJFOkSQXkLPApfX78qGL6LrMwMKjHARxHtCf2TUEZrgM+fyaxEdsK0ByDNZK0CoVMMhIK7LK0TtGJp/KpFd2f1wbp1ZjA==",
+            "expires": "2026-05-25T22:03:40.000Z",
+            "maxAge": 7200,
+            "domain": "localiza.com",
+            "path": "/",
+            "httpOnly": true,
+            "hostOnly": false,
+            "creation": "2026-05-25T20:03:40.818Z",
+            "lastAccessed": "2026-05-25T20:03:40.818Z"
+          },
+          {
+            "key": "bm_sz",
+            "value": "31F424109A68C5E42D08E7395D5AA180~YAAQ0ikMF5WPb1aeAQAAhGi8YB/S5u6OQJyN06l53r1FIPjBG1Fg85x7tAfiDe+/p5MxBOmevxe+lAkf/yMsMD00wo/ZfXM5NZzefsPep+0mChKb92lqUjdIeqOKm/CshI5OYXy88woP+/mnBg8IjSdsr+nSpVZjbeAqHDwwduot+HIBM27CuiS1rymjbJVsduJ1YcHQTintYt/3SkrgCIMG2owQL/ci0DgUJ91VruvOhBUUw08sZEEhI3ua+dDn/XSlriuIYbQW32wcemdbTIQe1JK3anbiYbVY9KpsKWf4J/K71rzdg5yxIZqRi2zPdeIGpmMpAEq+YBt9l1J09loNdUMnNTQn/xryCk2GGSN/wi2l0ULAgzCuwh4oCekuzNEszlCqNNihwU3f0xpp~4403768~4404294",
+            "expires": "2026-05-26T00:03:40.000Z",
+            "maxAge": 14400,
+            "domain": "localiza.com",
+            "path": "/",
+            "hostOnly": false,
+            "creation": "2026-05-25T20:03:40.819Z",
+            "lastAccessed": "2026-05-25T20:03:40.819Z"
+          }
+        ]
+      },
+      "userData": {},
+      "maxErrorScore": 3,
+      "errorScoreDecrement": 0.5,
+      "expiresAt": "2026-05-25T20:53:40.462Z",
+      "createdAt": "2026-05-25T20:03:40.462Z",
+      "usageCount": 1,
+      "maxUsageCount": 50,
+      "errorScore": 0
+    }
+  ]
+}
